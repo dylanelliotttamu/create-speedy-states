@@ -1,0 +1,11 @@
+*.swp
+*.grd
+*.ctl
+speedy_states.4*
+speedy_states.6*
+temp_*
+speedy_states_multi.6*
+*.out
+*.out_*
+*.o
+
